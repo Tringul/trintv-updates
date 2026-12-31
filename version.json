@@ -1,0 +1,6 @@
+{
+  "versionCode": 235,
+  "versionName": "1.3.9",
+  "apkUrl": "https://github.com/Tringul/trintv-updates/releases/download/v235/TrinTV-v235.apk",
+  "notes": "Novedades de la 1.3.9:\n• Las actualizaciones se descargan ahora desde GitHub, con la nueva web como reserva.\n• La app ya usa la nueva dirección de la web.\n\nSi vienes de una versión anterior a la 1.3.8, también tienes:\n• Nuevo mando a distancia: controla la tele desde el móvil, con lo que se está viendo, el volumen, las secciones y los canales de TV.\n• Tu lista de seguimiento en el mando: elige una película o un capítulo y ponlo en la tele, o continúa por donde ibas.\n• El icono del mando aparece en Inicio cuando el móvil detecta la tele.\n• Página de Ajustes renovada en tele, tablet y móvil.\n• Iconos nuevos en el menú.\n• Menús del móvil con el borde más claro.\n• En el móvil, Inicio se actualiza deslizando hacia abajo.\n• El perfil solo se pide al abrir la app, no al volver de otra.\n• Ayuda actualizada, con «Ver juntos» y el mando a distancia.\n\nPara usar el mando, instala esta versión en la tele y en el móvil."
+}
